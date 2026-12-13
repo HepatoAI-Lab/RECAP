@@ -1,0 +1,22 @@
+PAIR-TLS
+Copyright 2026 HepatoAI-Lab
+
+This product includes software derived from PIVOT
+(https://github.com/HepatoAI-Lab/PIVOT), licensed under the Apache License 2.0.
+
+Modified for the PAIR-TLS study to use a binary iTLS endpoint, one H&E
+pathology teacher, a MARS-MRI-compatible shared MRI backbone, and MRI-only
+clinical inference.
+
+SCOPE is a local research adaptation of HepatoAI-Lab/PAIR-TLS
+https://github.com/HepatoAI-Lab/PAIR-TLS
+Source commit 63ba8b47eba22d43bf34e832733d8cddb21595f9 (Apache-2.0).
+Modifications in 2026 include OS endpoints, separate MRI encoders,
+survival losses, training-only pathology alignment, clinical fusion and
+survival evaluation. SCOPE is not an official release of PAIR-TLS.
+
+RECAP is adapted from HepatoAI-Lab/SCOPE
+https://github.com/HepatoAI-Lab/SCOPE
+Source commit 7e6ea4af8e3a06a91515c87d481ee8176dabe399 (Apache-2.0).
+Modifications in 2026 include the RFS endpoint, clinical predictors,
+competing event analysis, evaluation windows and validation checks.

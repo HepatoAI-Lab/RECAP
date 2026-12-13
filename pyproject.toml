@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recap-rfs"
+version = "0.1.0"
+description = "Research implementation of pathology-guided MRI prediction of recurrence-free survival after HCC resection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "numpy>=1.25,<2",
+    "scipy>=1.11,<2",
+    "pandas>=2,<3",
+    "torch>=2.6",
+    "PyYAML>=6",
+]
+
+[project.urls]
+Repository = "https://github.com/HepatoAI-Lab/RECAP"
+
+[project.optional-dependencies]
+images = ["nibabel>=5.2,<5.5", "SimpleITK>=2.3"]
+dev = ["pytest>=8", "ruff>=0.10"]
+
+[project.scripts]
+recap-rfs = "recap_rfs.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["recap_rfs*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 104

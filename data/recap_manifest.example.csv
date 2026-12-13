@@ -1,0 +1,3 @@
+patient_id,center,split,RFS_time,RFS_event,first_event_type,female,albi_score,diameter_cm,tumour_count,afp_ng_ml,T1WI,T2WI,DWI,AP,PVP,DP,he_slide_embeddings
+EX_0001,EX_A,train,41.2,0,censored,0,-2.81,3.2,1,12.1,EX_0001/T1WI.npz,EX_0001/T2WI.npz,EX_0001/DWI.npz,EX_0001/AP.npz,EX_0001/PVP.npz,EX_0001/DP.npz,EX_0001_HE_1.pt;EX_0001_HE_2.pt
+EX_0002,EX_B,external,26.7,1,recurrence,1,-2.35,4.1,2,192.0,EX_0002/T1WI.npz,EX_0002/T2WI.npz,EX_0002/DWI.npz,EX_0002/AP.npz,EX_0002/PVP.npz,EX_0002/DP.npz,

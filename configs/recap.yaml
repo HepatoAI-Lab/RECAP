@@ -1,0 +1,29 @@
+# Research defaults for development. Paths are relative to this YAML.
+sequences: [T1WI, T2WI, DWI, AP, PVP, DP]
+paths:
+  gigapath_repo: ../../prov-gigapath
+  gigapath_tile_checkpoint: ../../prov-gigapath/hf_weights/pytorch_model.bin
+  gigapath_slide_checkpoint: ../../prov-gigapath/hf_weights/slide_encoder.pth
+model:
+  backbone: mars
+  mars_repo: ../../MARS-MRI
+  mars_factory: mars_mri.models:build_model
+  mars_checkpoint: ../../MARS-MRI/weights/mars_mri.pt
+  feature_dim: 768  # adjust to the feature width returned per sequence
+  embedding_dim: 256
+  slide_dim: 768
+  attention_dim: 128
+training:
+  seed: 20261213
+  workers: 0
+  batch_size: 1
+  pathology_epochs: 50
+  pathology_lr: 0.0001
+  mri_epochs: 80
+  fine_tune: true
+  head_lr: 0.0001
+  backbone_lr: 0.00001
+  weight_decay: 0.00001
+  alignment_weight: 0.10
+  gamma: 3.0
+  clinical_penalty: 0.0

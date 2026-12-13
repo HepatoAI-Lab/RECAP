@@ -1,0 +1,2 @@
+patient_id,center,split,RFS_time,RFS_event,first_event_type,female,albi_score,diameter_cm,tumour_count,afp_ng_ml
+EX_0001,EX_A,train,41.2,0,censored,0,-2.81,3.2,1,12.1

@@ -1,0 +1,3 @@
+slide_id,patient_id,stain,slide_path
+EX_0001_HE_1,EX_0001,he,/slides/EX_0001_HE_1.svs
+EX_0001_HE_2,EX_0001,he,/slides/EX_0001_HE_2.svs
